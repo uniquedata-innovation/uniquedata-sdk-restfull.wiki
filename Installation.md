@@ -13,6 +13,8 @@
 </dependency>
 ```
 
+---
+
 ### System Requirements  
 - **Java 17+**  
 
